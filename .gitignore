@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# key material
+server_sig_sk.bin
+server_sig_pk.bin
